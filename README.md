@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Abiolaks 👋
 
-<!--
-**abiolaks/abiolaks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+## 👨‍💻 About me
+- 🌱 I’m continuously learning and building practical software projects.
+- 🤝 I enjoy collaborating on open-source and community-driven work.
+- 💡 I like solving real-world problems with clean, maintainable code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech interests
+- Backend development
+- Cloud and DevOps
+- Automation and developer tooling
+
+## 📌 Featured
+Explore my pinned repositories below for projects I’m actively proud of.
+
+## 📫 Connect
+- GitHub: [@abiolaks](https://github.com/abiolaks)
